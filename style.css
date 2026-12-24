@@ -151,3 +151,54 @@
         grid-template-columns: 1fr;
     }
 }
+/* Executive Competencies Panel */
+
+.executive-competencies {
+    margin-top: 35px;
+    padding: 35px;
+    background: linear-gradient(
+        135deg,
+        #142D4E,
+        #24476B
+    );
+    border-radius: 12px;
+    color: #FFFFFF;
+    box-shadow: 0 10px 25px rgba(20, 45, 78, 0.12);
+}
+
+.competency-label {
+    color: #D4AF72;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.executive-competencies h3 {
+    color: #FFFFFF;
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.competency-list {
+    display: grid;
+    gap: 15px;
+}
+
+.competency-list div {
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    font-size: 14px;
+}
+
+.competency-list span {
+    color: #D4AF72;
+    font-weight: 700;
+    margin-right: 15px;
+}
+
+.competency-list div:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
