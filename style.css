@@ -55,3 +55,99 @@
     transform: translateY(-6px);
     box-shadow: 0 12px 28px rgba(20, 45, 78, 0.15);
 }
+/* ===================================
+   EMPLOYEE TRAINING CARD DESIGN
+   =================================== */
+
+/* General Training Card Style */
+
+#training .card {
+    border: 1px solid #D8E1EA;
+    border-radius: 12px;
+    padding: 30px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* 01 - Microsoft 365 Training */
+
+#training .card:nth-child(1) {
+    background-color: #E3F2FD;
+    border-top: 4px solid #2196F3;
+}
+
+/* 02 - Cybersecurity Awareness */
+
+#training .card:nth-child(2) {
+    background-color: #FCE8EC;
+    border-top: 4px solid #D96C82;
+}
+
+/* 03 - Computer Fundamentals */
+
+#training .card:nth-child(3) {
+    background-color: #E5F5EA;
+    border-top: 4px solid #43A876;
+}
+
+/* 04 - AI Awareness Training */
+
+#training .card:nth-child(4) {
+    background-color: #EEE8FA;
+    border-top: 4px solid #9370DB;
+}
+
+/* Training Card Titles */
+
+#training .card h3 {
+    color: #142D4E;
+    font-weight: 700;
+}
+
+/* Training Card Numbers */
+
+#training .card-index {
+    color: #A67C3D;
+    font-weight: 700;
+}
+
+/* Training Card Description */
+
+#training .card p {
+    color: #52657A;
+    line-height: 1.7;
+}
+
+/* Hover Animation */
+
+#training .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(20, 45, 78, 0.15);
+}
+
+/* Mobile Friendly */
+
+@media (max-width: 768px) {
+    #training .card {
+        padding: 24px;
+    }
+}
+/* ===================================
+   EMPLOYEE TRAINING - 2 x 2 LAYOUT
+   =================================== */
+
+/* Desktop: Two Cards Per Row */
+
+#training .cards.three {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Mobile: One Card Per Row */
+
+@media (max-width: 768px) {
+    #training .cards.three {
+        grid-template-columns: 1fr;
+    }
+}
